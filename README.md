@@ -14,5 +14,5 @@
 1. [Prompt Templates](./1-prompt-templates/) – 5 iterative prompt improvements with measured results.
 2. [AI Coding & Debugging](./2-ai-coding/) – AI-generated code, a real bug identified, the fix, and root-cause analysis.
 3. [Productivity Samples](./3-productivity/) – AI-assisted summary, email, and slide outline with verification notes.
-4. [Individual AI Mini-Project](./4-ai-mini-project/) – Complete working mini-project, test logs, and Responsible AI checks.
+4. [Individual AI Mini-Project](./Mini_Project/) – Complete working mini-project, test logs, and Responsible AI checks.
 5. [Reflection](./5-reflection.md) – Key takeaways, AI limitations observed, and future workflow improvements.
