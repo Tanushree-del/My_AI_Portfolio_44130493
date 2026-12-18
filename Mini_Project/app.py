@@ -23,7 +23,7 @@ if not api_key:
     st.stop()
 
 client = Groq(api_key=api_key)
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 
 REQUIRED_COLUMNS = [
     "reg_id", "event_name", "department", "year_of_study",
