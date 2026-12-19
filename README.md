@@ -1,7 +1,7 @@
 # Generative AI Portfolio — Tanushree
 
 **Student Name:** Tanushree M      
-**Course / Module:** T.I.M.E. — Generative AI Module  
+**Course / Module:** B.E - ECE  
 **GitHub Repository:** `My_AI_Portfolio_44130493`  
 **Core Skills Learned:** Structured Prompt Engineering, AI-Assisted Code Generation & Debugging, Workplace Productivity Automation, Python & Streamlit App Development, Groq LLM API Integration  
 
